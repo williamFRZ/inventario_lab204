@@ -1,0 +1,285 @@
+/* =========================================
+   BASE E RESET
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0; 
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* =========================================
+   NAVBAR (Menu Superior)
+   ========================================= */
+.navbar {
+    background-color: #343a40;
+    color: white;
+    padding: 10px 0;
+    margin-bottom: 20px;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links a {
+    color: #ccc;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+/* =========================================
+   CABEÇALHOS E FILTROS
+   ========================================= */
+header {
+    background-color: #0056b3;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+.filtros {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    align-items: center;
+}
+
+input[type="text"], input[type="number"], select, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    flex: 1;
+    font-size: 16px;
+}
+
+button, .btn {
+    padding: 10px 20px;
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+button:hover, .btn:hover {
+    background-color: #004494;
+}
+
+/* =========================================
+   TABELA PRINCIPAL - LAB 204
+   ========================================= */
+.tabela-container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    overflow: hidden; 
+    border: 1px solid #e9ecef;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px; 
+}
+
+thead {
+    background-color: #f1f3f5;
+    border-bottom: 2px solid #dee2e6;
+}
+
+thead th {
+    color: #495057;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    padding: 16px;
+    text-align: left;
+}
+
+tbody td {
+    padding: 16px;
+    vertical-align: middle;
+    border-bottom: 1px solid #f1f3f5;
+    color: #333;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fdfdfe;
+}
+
+tbody tr:hover {
+    background-color: #f8f9fa;
+    transition: background-color 0.2s ease;
+}
+
+tbody td:first-child strong {
+    color: #0056b3;
+    font-size: 16px;
+}
+
+/* =========================================
+   BADGES (Etiquetas de Quantidade)
+   ========================================= */
+.badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    color: white;
+    display: inline-block;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.badge-exato { background-color: #6c757d; }
+.badge-pouco { background-color: #e63946; } 
+.badge-medio { background-color: #f4a261; } 
+.badge-muito { background-color: #2a9d8f; } 
+
+/* =========================================
+   BOTÕES DE AÇÃO (Editar / Excluir)
+   ========================================= */
+.btn-acao {
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    margin: 0 4px;
+    display: inline-block;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-acao:hover {
+    transform: translateY(-2px); 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.btn-editar {
+    background-color: #ffb703; 
+    color: #000;
+}
+.btn-editar:hover { background-color: #fb8500; color: white;}
+
+.btn-deletar {
+    background-color: #ef233c; 
+}
+.btn-deletar:hover { background-color: #d90429; }
+
+/* =========================================
+   GRID E FORMULÁRIOS (Gerenciar / Editar)
+   ========================================= */
+.alerta {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border: 1px solid #c3e6cb;
+}
+
+.grid-forms {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card-full {
+    grid-column: 1 / -1;
+}
+
+.card h2 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #0056b3;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+    width: 100%;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.checkbox-group input {
+    width: auto;
+    flex: none;
+}
+
+.btn-voltar {
+    background-color: transparent;
+    border: 1px solid white;
+    margin-left: 15px;
+}
+.btn-voltar:hover {
+    background-color: white;
+    color: #0056b3;
+}
